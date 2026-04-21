@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Optimization"
+  short_description: "Audit and improve SEO across major search engines."
+  default_prompt: "Use $seo-optimization to audit this site and produce a prioritized SEO action plan."

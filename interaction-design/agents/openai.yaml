@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interaction Design"
+  short_description: "Add motion, feedback, transitions, and polished UI states."
+  default_prompt: "Use $interaction-design to design and implement polished microinteractions and motion for this UI."

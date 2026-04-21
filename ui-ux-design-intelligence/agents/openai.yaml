@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX Design Intelligence"
+  short_description: "Plan, build, review, and optimize UI/UX across 10 stacks"
+  default_prompt: "Use $ui-ux-design-intelligence to plan, design, implement, review, and improve a web or mobile UI with strong UX, visual direction, and stack-specific guidance."
